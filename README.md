@@ -1,5 +1,7 @@
 # ConsoleTrek
-A Re-discovered Country: Console Trek, 2026!
+A Re-Discovered Country: Console Trek, 2026.
+
+Just in time for some "happy holiday hacking" for that [VB.Net Community](https://rumble.com/c/c-7970576)!
 
 # Galactic Star Trek Simulator
 
