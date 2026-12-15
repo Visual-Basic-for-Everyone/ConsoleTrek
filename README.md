@@ -3,7 +3,7 @@ A Re-discovered Country: Console Trek, 2026!
 
 # Galactic Star Trek Simulator
 
-A modern recreation of the classic 1971 mainframe text tactical game, written in **Visual Basic .NET** targeting **.NET 8.0**. Manage your ship's energy, navigate a 64-quadrant galaxy map, and locate Starbases to rearm as you hunt down Klingon battlecruisers.
+A modern recreation of the classic 1971 mainframe text tactical game, written in **Visual Basic .NET** targeting **.NET 10.0**. Manage your ship's energy, navigate a 64-quadrant galaxy map, and locate Starbases to rearm as you hunt down Klingon battlecruisers.
 
 ---
 
